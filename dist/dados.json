@@ -1,0 +1,17 @@
+{
+    "operador": "Nixon",
+    "contadores": {
+        "Validações": 5,
+        "Renovações": 0,
+        "Alterações": 1,
+        "Checklist App": 1,
+        "Checklist Base": 0,
+        "Checklist Reprovado": 0,
+        "Cadastro BRK": 3,
+        "Cadastro Frota": 3,
+        "ET": 0,
+        "TDD": 1,
+        "ONB": 1,
+        "GRS": 0
+    }
+}
